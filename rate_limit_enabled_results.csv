@@ -1,0 +1,8 @@
+Request,Status_Code,Response_Time_ms,Result
+1,200,60.748,Accepted
+2,200,55.793,Accepted
+3,200,55.923,Accepted
+4,200,63.856,Accepted
+5,200,55.495,Accepted
+6,429,6.876,Rejected
+7,429,19.511,Rejected
